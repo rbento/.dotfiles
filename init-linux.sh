@@ -41,7 +41,7 @@ sudo dnf install -y --skip-unavailable \
   https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
 
 # ── Packages: system & desktop ────────────────────────────────────────────────
-sudo dnf install -y --skip-unavailable fuse-libs hack-fonts freetype-devel libX11-devel plasma-workspace-x11 xorg-x11-server-Xorg
+sudo dnf install -y --skip-unavailable fuse-libs hack-fonts freetype-devel libXfixes-devel libXrandr-devel libXcursor-devel libXi-devel libX11-devel mesa-libGL-devel plasma-workspace-x11 xorg-x11-server-Xorg
 
 # ── Packages: shell & CLI utilities ───────────────────────────────────────────
 sudo dnf install -y --skip-unavailable bash bash-completion bat btop curl fd-find fzf jq nmap ripgrep tmux tree wget wl-clipboard xclip
@@ -50,7 +50,7 @@ sudo dnf install -y --skip-unavailable bash bash-completion bat btop curl fd-fin
 sudo dnf install -y --skip-unavailable emacs mousepad vim-X11 vim-enhanced
 
 # ── Packages: compilers & build tools ─────────────────────────────────────────
-sudo dnf install -y --skip-unavailable bear clang clang-tools-extra cmake ctags gcc gcc-c++ make mold ninja-build
+sudo dnf install -y --skip-unavailable bear clang clang-tools-extra cmake ctags gcc gcc-c++ llvm lld make mold ninja-build
 
 # ── Packages: assemblers ──────────────────────────────────────────────────────
 sudo dnf install -y --skip-unavailable cc65 dasm nasm
@@ -127,8 +127,9 @@ fd --version
 fzf --version
 git --version
 jq --version
+llvm-ar --version
 perl --version
-pkg-config --modversion freetype2
+pkg-config --modversion freetype2 xfixes xrandr
 rg --version
 tree --version
 wget --version
