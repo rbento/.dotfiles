@@ -41,7 +41,7 @@ sudo dnf install -y --skip-unavailable \
   https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
 
 # ── Packages: system & desktop ────────────────────────────────────────────────
-sudo dnf install -y --skip-unavailable fuse-libs hack-fonts libX11-devel plasma-workspace-x11 xorg-x11-server-Xorg
+sudo dnf install -y --skip-unavailable fuse-libs hack-fonts freetype-devel libX11-devel plasma-workspace-x11 xorg-x11-server-Xorg
 
 # ── Packages: shell & CLI utilities ───────────────────────────────────────────
 sudo dnf install -y --skip-unavailable bash bash-completion bat btop curl fd-find fzf jq nmap ripgrep tmux tree wget wl-clipboard xclip
@@ -128,6 +128,7 @@ fzf --version
 git --version
 jq --version
 perl --version
+pkg-config --modversion freetype2
 rg --version
 tree --version
 wget --version
